@@ -1,20 +1,19 @@
 {
   "FolderOrderSettings":[
     {"name":"GMQuest","order":2,"path":"folders/GMQuest.yy",},
-    {"name":"System","order":1,"path":"folders/GMQuest/System.yy",},
-    {"name":"GMQG","order":7,"path":"folders/GMQuest/System/GMQG.yy",},
-    {"name":"GMQT","order":9,"path":"folders/GMQuest/System/GMQT.yy",},
+    {"name":"GMQT","order":2,"path":"folders/GMQuest/System/GMQT.yy",},
   ],
   "ResourceOrderSettings":[
     {"name":"obj_quest","order":3,"path":"objects/obj_quest/obj_quest.yy",},
-    {"name":"gmq_init","order":8,"path":"scripts/gmq_init/gmq_init.yy",},
+    {"name":"gmq_init","order":1,"path":"scripts/gmq_init/gmq_init.yy",},
+    {"name":"GMQuestConfig","order":3,"path":"scripts/GMQuestConfig/GMQuestConfig.yy",},
     {"name":"GMQuestGiver","order":2,"path":"scripts/GMQuestGiver/GMQuestGiver.yy",},
-    {"name":"GMQuestGiverManager","order":3,"path":"scripts/GMQuestGiverManager/GMQuestGiverManager.yy",},
+    {"name":"GMQuestLoadFromFile","order":5,"path":"scripts/GMQuestLoadFromFile/GMQuestLoadFromFile.yy",},
+    {"name":"GMQuestSaveToFile","order":4,"path":"scripts/GMQuestSaveToFile/GMQuestSaveToFile.yy",},
+    {"name":"GMQuestTracker","order":1,"path":"scripts/GMQuestTracker/GMQuestTracker.yy",},
     {"name":"qg_complete","order":2,"path":"scripts/qg_complete/qg_complete.yy",},
     {"name":"qg_enable","order":1,"path":"scripts/qg_enable/qg_enable.yy",},
     {"name":"qg_get_all","order":4,"path":"scripts/qg_get_all/qg_get_all.yy",},
     {"name":"qg_get","order":3,"path":"scripts/qg_get/qg_get.yy",},
-    {"name":"Script2_5","order":5,"path":"scripts/Script2_5/Script2_5.yy",},
-    {"name":"Script2_7","order":6,"path":"scripts/Script2_7/Script2_7.yy",},
   ],
 }

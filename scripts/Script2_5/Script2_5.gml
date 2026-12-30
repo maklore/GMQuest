@@ -1,3 +1,0 @@
-function qg_create(){
-
-}

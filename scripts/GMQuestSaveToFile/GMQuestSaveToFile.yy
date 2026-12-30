@@ -1,12 +1,12 @@
 {
   "$GMScript":"v1",
-  "%Name":"Script2_7",
+  "%Name":"GMQuestSaveToFile",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"Script2_7",
+  "name":"GMQuestSaveToFile",
   "parent":{
-    "name":"GMQG",
-    "path":"folders/GMQuest/System/GMQG.yy",
+    "name":"GMQuest",
+    "path":"folders/GMQuest.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

@@ -1,5 +1,5 @@
 /// @desc Function Description
-function GMQuestTracker() {
+function gmquest_tracker() {
     
     static __qt = undefined;
 	
@@ -9,9 +9,7 @@ function GMQuestTracker() {
     
     __qt = {};
     __qt.__q_list = {};
-    __qt.__q_tracked = [];
     
-    __qt.assign = __qt_assign;
     //__qt.update = __qt_update;
     //__qt.abandon = __qt_abandon;
     //__qt.track = __qt_track;

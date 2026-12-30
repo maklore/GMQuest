@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"GMQuestGiverManager",
+  "%Name":"GMQuestConfig",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"GMQuestGiverManager",
+  "name":"GMQuestConfig",
   "parent":{
     "name":"GMQuest",
     "path":"folders/GMQuest.yy",

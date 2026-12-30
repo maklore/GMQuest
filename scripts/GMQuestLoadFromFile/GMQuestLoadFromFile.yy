@@ -1,12 +1,12 @@
 {
   "$GMScript":"v1",
-  "%Name":"Script2_5",
+  "%Name":"GMQuestLoadFromFile",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"Script2_5",
+  "name":"GMQuestLoadFromFile",
   "parent":{
-    "name":"GMQG",
-    "path":"folders/GMQuest/System/GMQG.yy",
+    "name":"GMQuest",
+    "path":"folders/GMQuest.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

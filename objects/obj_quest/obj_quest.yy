@@ -8,7 +8,7 @@
   "name":"obj_quest",
   "overriddenProperties":[],
   "parent":{
-    "name":"GMQuest.",
+    "name":"GMQuest",
     "path":"GMQuest.yyp",
   },
   "parentObjectId":null,
