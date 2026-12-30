@@ -18,7 +18,7 @@
   "name":"Room1",
   "parent":{
     "name":"GMQuest.",
-    "path":"GMQuest..yyp",
+    "path":"GMQuest.yyp",
   },
   "parentRoom":null,
   "physicsSettings":{
