@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"qg_get_all",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"qg_get_all",
+  "parent":{
+    "name":"GMQG",
+    "path":"folders/GMQuest/System/GMQG.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMQuestGiverManager",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMQuestGiverManager",
+  "parent":{
+    "name":"GMQuest",
+    "path":"folders/GMQuest.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"qt_assign",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"qt_assign",
+  "parent":{
+    "name":"GMQT",
+    "path":"folders/GMQuest/System/GMQT.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
